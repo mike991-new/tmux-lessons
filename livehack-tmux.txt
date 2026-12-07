@@ -1,0 +1,10 @@
+Команды:
+      tmux -V  - показать версию 
+      tmux new -s learn  - создать сессию с именем learn
+      tmux ls - показать список сессий 
+      tmux attach -t learn - подключиться к сессии learn 
+      tmux kill-session -t learn - убить сессию learn
+
+HotKey:
+    (Ctrl+b) или (Ctrl+a) - префикс
+    префикс + D - отключиться от сессии
