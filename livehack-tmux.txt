@@ -5,6 +5,8 @@
       tmux attach -t learn - подключиться к сессии learn 
       tmux kill-session -t learn - убить сессию learn
       tmux list-buffers - проверить содержимое буфера
+      tmux kill-server -убить все сессии
+
 
 HotKey:
     (Ctrl+b) или (Ctrl+a) - префикс
@@ -29,6 +31,12 @@ HotKey:
     префикс + Q - показать номера панелей 
 
     префикс + r - перечитать конфиг 
+
+    префикс + Ctrl+S - сохранить окружение tmux
+    префикс + Ctrl+R - восстановить окружение
+
+
+
 
 copy mode:
     префикс + [ - включить copy mode
